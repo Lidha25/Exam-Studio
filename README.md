@@ -45,3 +45,11 @@ Comparison ignores column aliases but respects column positions, value types, du
 ## Assignment explanation: difficulty of the starting materials
 
 The starting materials are heterogeneous: Word instructions, spreadsheets, pipe-delimited files and several SQLite databases span different cases and skills. Building a reliable practice site requires understanding both the accounting question and each dataset's structure, selecting appropriate tasks, checking reference results and preserving links to the original evidence. IntegrateCo adds mismatched systems, aggregation levels and a contradictory subtraction instruction; audit exercises also require judgement rather than a single numerical answer. Turning these sources into consistent, reviewable exercises therefore requires content validation as well as website development. The previous cases were not supplied as a comparison, so this explanation describes the present difficulty without assuming their exact scope.
+
+## Question tracker
+
+The library and My progress page show Not started, In progress and Completed for every question. Typing an answer, explanation or checklist selection marks a question In progress. Students can mark a question Completed themselves, reopen it, or complete the existing self-review. Editing saved work reopens completion and invalidates the old self-review. Completion is a student's practice record, not an automatic correctness grade. Merely opening a question does not mark it started.
+
+Existing saved drafts and self-reviews are retained: drafts become In progress and self-reviewed questions become Completed. The tracker offers combined topic/status/search filters, topic totals and a Continue question shortcut for the most recently edited unfinished question. Text exports include each question's status. Data remains in the existing browser localStorage; no login, profile, external service or cross-device synchronization is added. Clearing site storage removes drafts and statuses.
+
+Technology: HTML/CSS, vanilla JavaScript and localStorage on the existing GitHub Pages host. Run `node tests/question-tracker.test.cjs` for status, migration, persistence and filtering checks.
